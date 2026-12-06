@@ -6,9 +6,14 @@ Generated feeds for sites that do not publish their own.
 
 | Site | Feed URL |
 | --- | --- |
-| Claude Blog | `https://raw.githubusercontent.com/sethrylan/rss/main/claude.xml` |
 | XBOW Blog | `https://raw.githubusercontent.com/sethrylan/rss/main/xbow.xml` |
 | Livable City Lab News | `https://raw.githubusercontent.com/sethrylan/rss/main/livablecitylab.xml` |
+
+## Retired feeds
+
+| Site | Official feed |
+| --- | --- |
+| Claude Blog | `https://claude.com/resources/articles/rss.xml` |
 
 ## Adding a feed
 
