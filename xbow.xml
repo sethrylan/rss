@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://xbow.com/blog</id>
   <title>XBOW Blog</title>
-  <updated>2026-12-08T14:02:29.235000+00:00</updated>
+  <updated>2026-12-08T17:36:00+00:00</updated>
   <author>
     <name>XBOW</name>
   </author>
@@ -10,6 +10,61 @@
   <link href="https://raw.githubusercontent.com/sethrylan/rss/main/xbow.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>AI-powered pentesting insights from XBOW.</subtitle>
+  <entry>
+    <id>https://xbow.com/blog/what-is-external-attack-surface-management-easm</id>
+    <title>What Is External Attack Surface Management (EASM)? Gartner Insights &amp; Best Practices</title>
+    <updated>2026-12-08T17:36:00+00:00</updated>
+    <author>
+      <name>XBOW Team</name>
+    </author>
+    <link href="https://xbow.com/blog/what-is-external-attack-surface-management-easm"/>
+    <summary>By XBOW Team</summary>
+    <published>2026-12-08T17:36:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://xbow.com/blog/what-is-caasm</id>
+    <title>What Is CAASM? Tools, Use Cases, and CAASM vs. CSPM</title>
+    <updated>2026-12-08T17:35:00+00:00</updated>
+    <author>
+      <name>XBOW Team</name>
+    </author>
+    <link href="https://xbow.com/blog/what-is-caasm"/>
+    <summary>By XBOW Team</summary>
+    <published>2026-12-08T17:35:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://xbow.com/blog/attack-surface-reduction-metrics</id>
+    <title>Attack Surface Reduction Metrics: What CISOs Should Report</title>
+    <updated>2026-12-08T17:35:00+00:00</updated>
+    <author>
+      <name>XBOW Team</name>
+    </author>
+    <link href="https://xbow.com/blog/attack-surface-reduction-metrics"/>
+    <summary>By XBOW Team</summary>
+    <published>2026-12-08T17:35:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://xbow.com/blog/security-automation-workload</id>
+    <title>What Automation Actually Does to Security Team Workload</title>
+    <updated>2026-12-08T17:34:00+00:00</updated>
+    <author>
+      <name>XBOW Team</name>
+    </author>
+    <link href="https://xbow.com/blog/security-automation-workload"/>
+    <summary>By XBOW Team</summary>
+    <published>2026-12-08T17:34:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://xbow.com/blog/attack-surface-management-vs-vulnerability-management</id>
+    <title>Attack Surface Management vs. Vulnerability Management: Key Differences</title>
+    <updated>2026-12-08T17:34:00+00:00</updated>
+    <author>
+      <name>XBOW Team</name>
+    </author>
+    <link href="https://xbow.com/blog/attack-surface-management-vs-vulnerability-management"/>
+    <summary>By XBOW Team</summary>
+    <published>2026-12-08T17:34:00+00:00</published>
+  </entry>
   <entry>
     <id>https://xbow.com/blog/xbow-and-onapsis-uncover-three-more-sap-vulnerabilities-addressed-in-december-patch-day</id>
     <title>XBOW and Onapsis Uncover Three More SAP Vulnerabilities Addressed in December Patch Day</title>
