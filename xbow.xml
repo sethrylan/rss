@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://xbow.com/blog</id>
   <title>XBOW Blog</title>
-  <updated>2026-12-08T17:36:00+00:00</updated>
+  <updated>2026-12-10T16:32:00+00:00</updated>
   <author>
     <name>XBOW</name>
   </author>
@@ -10,6 +10,17 @@
   <link href="https://raw.githubusercontent.com/sethrylan/rss/main/xbow.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>AI-powered pentesting insights from XBOW.</subtitle>
+  <entry>
+    <id>https://xbow.com/blog/exposure-management-vs-attack-surface-management</id>
+    <title>Exposure Management vs. Attack Surface Management (ASM): Key Differences</title>
+    <updated>2026-12-10T16:32:00+00:00</updated>
+    <author>
+      <name>XBOW Team</name>
+    </author>
+    <link href="https://xbow.com/blog/exposure-management-vs-attack-surface-management"/>
+    <summary>By XBOW Team</summary>
+    <published>2026-12-10T16:32:00+00:00</published>
+  </entry>
   <entry>
     <id>https://xbow.com/blog/what-is-external-attack-surface-management-easm</id>
     <title>What Is External Attack Surface Management (EASM)? Gartner Insights &amp; Best Practices</title>
