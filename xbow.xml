@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://xbow.com/blog</id>
   <title>XBOW Blog</title>
-  <updated>2026-12-21T20:34:00+00:00</updated>
+  <updated>2026-12-22T12:57:00+00:00</updated>
   <author>
     <name>XBOW</name>
   </author>
@@ -10,6 +10,17 @@
   <link href="https://raw.githubusercontent.com/sethrylan/rss/main/xbow.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>AI-powered pentesting insights from XBOW.</subtitle>
+  <entry>
+    <id>https://xbow.com/blog/inside-artex-5525-commands</id>
+    <title>Inside ARTEX: what 5,525 commands taught us</title>
+    <updated>2026-12-22T12:57:00+00:00</updated>
+    <author>
+      <name>Erdem Menges</name>
+    </author>
+    <link href="https://xbow.com/blog/inside-artex-5525-commands"/>
+    <summary>By Erdem Menges</summary>
+    <published>2026-12-22T12:57:00+00:00</published>
+  </entry>
   <entry>
     <id>https://xbow.com/blog/prove-who-can-reach-what</id>
     <title>Prove who can reach what</title>
